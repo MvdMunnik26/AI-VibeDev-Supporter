@@ -1,0 +1,51 @@
+# Security - Never commit these!
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets.yaml
+config/secrets.*
+
+# Claude Desktop Config (contains actual tokens)
+claude_desktop_config.json
+!claude_desktop_config.example.json
+
+# API Keys and Tokens
+**/api-keys.json
+**/token.json
+**/*secret*
+**/*password*
+**/*credential*
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies
+node_modules/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+build/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
