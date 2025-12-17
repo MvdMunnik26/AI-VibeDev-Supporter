@@ -13,7 +13,7 @@
 
 A production-ready framework that transforms how you develop applications by integrating AI-powered tools directly into your workflow. Security scanning, code reviews, test generation, and documentation—all automated and intelligent. 
 
-Oowww and it is very Vibe-coder friendly. I even left all the prep-work I did to get this far, in the project. You can find this information in the various .MD files, so you get a vibe *Pun intended!!" for the steps I took to get this project this far. Anthropic was pleased with my efforts, because I had to buy additional credits because I exhausted my tokens for 2 days staight (pro plan limits). :) 
+Oowww and it is very Vibe-coder friendly. I even left all the prep-work I did to get this far, in the project. You can find this information in the various .MD files, so you get a vibe *Pun intended!!" for the steps I took to get this project this far. Anthropic was pleased with my efforts. I had to buy additional credits because I exhausted my tokens for 2 days staight (pro plan limits). :) 
 
 ## ✨ Features
 
